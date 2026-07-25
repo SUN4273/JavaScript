@@ -1,0 +1,31 @@
+.cart-btn {
+  background-color: rgb(255, 216, 20);
+  color: black;
+  border: none;
+  padding: 10px 60px;
+  border-radius: 30px;
+  font-size: 20px;
+  cursor: pointer;
+
+}
+
+.req-btn {
+  background-color: black;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: bold;
+  margin-right: 20px;
+  cursor: pointer;
+}
+
+.schedule-btn {
+  background-color: rgb(230, 230, 230);
+  color: black;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}

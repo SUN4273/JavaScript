@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>cart Quantity</title>
+</head>
+<body>
+  
+  <button onclick="
+    showQuantity();
+    ">Show Quantity</button>
+
+  <button onclick="
+  cartUpdate(1);
+  ">Add to cart</button>
+
+  <button onclick="
+  cartUpdate(2);
+  ">+2</button>
+
+  <button onclick="
+  cartUpdate(3);
+  ">+3</button>
+
+  <button onclick="
+  cartUpdate(4);
+  ">+4</button>
+
+  <button onclick="
+  cartUpdate(5);
+  ">+5</button>
+
+  <button onclick="
+  cartUpdate(-1);
+  ">Remove from cart</button>
+
+  <button onclick="
+  cartUpdate(-2);
+  ">-2</button>
+
+  <button onclick="
+  cartUpdate(-3);
+  ">-3</button>
+  <p class="js-output"></p>
+
+</body>
+<script>
+  let cartQuantity = 0;
+  showQuantity();
+
+  function cartUpdate(value) {
+    if(cartQuantity + value > 10)
+    {
+      alert(`Cart is full`);
+      return;
+    }
+    if(cartQuantity + value < 1)
+    {
+      alert(`Not enough items in the cart`);
+      return;
+    }
+
+    cartQuantity += value;
+    showQuantity();
+
+  }
+
+  function showQuantity() {
+
+    document.querySelector('.js-output').innerHTML = `Cart Qunatity : ${cartQuantity}`;
+  }
+</script>
+</html>

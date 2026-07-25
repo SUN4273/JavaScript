@@ -1,0 +1,25 @@
+.todo-date {
+  padding-right: 40px;
+  padding-top: 10px;
+  padding-bottom : 10px;
+}
+
+.input-todo {
+  padding-right: 40px;
+  padding-top: 10px;
+  padding-bottom : 10px;
+}
+
+p {
+  font-family: arial;
+}
+
+.add-btn {
+  background-color: green;
+  color: white;
+  border: none;
+  padding-left: 40px;
+  padding-right: 40px;
+  padding-top: 10px;
+  padding-bottom : 10px;
+}

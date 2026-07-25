@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Convert Celcius to Fahrenheit</title>
+</head>
+<body>
+ <button onclick="
+    tempChange(25,'C');
+    tempChange(86,'F');
+  ">convertTemp</button>
+
+  <button onclick="
+    convertDistance(5,'mile','Km');
+    convertDistance(5,'Km','ft');
+    convertDistance(5,'mile','ft');
+    console.log(convertDistance(5,'lbs','lbs'));
+    
+
+  ">Miles To Km</button>
+</body>
+
+<script>
+  function tempChange(degree,unit) {
+
+    if(unit === 'C'){
+      console.log(`Fahrenheit = ${(degree *9/5) + 32 }C`);
+    } else if(unit === 'F')
+    {
+      console.log(`Celsius = ${(degree -32) *5/9 }F`);
+    }
+  }
+
+  function convertDistance(distance,from,To){
+
+    if(from !== 'Km'&& from !== 'mile' && from!== 'ft'){
+      return `Invalid unit: ${from}`;
+    } else if (To !== 'Km' && To !== 'mile' && To !== 'ft') {
+      return `Invalid unit: ${To}`;
+    }
+
+
+
+    if(from === 'mile' && To ==='Km'){
+      console.log(`${distance} miles = ${distance * 1.6}km`);
+    } 
+    else if(from === 'Km' && To ==='mile'){
+      console.log(`${distance}km = ${Math.round(distance*0.62)} miles`);
+    }
+    else if(from === To){
+      console.log(`${distance}km = ${To}km`);
+    }
+    else if (from ==='mile' && To ==='mile') {
+      console.log(`${distance}mile = ${distance}mile`);
+    }
+    else if(from === 'mile' && To ==='ft')
+    {
+      console.log(`${distance}mile = ${distance*5280}ft`);
+    }
+    else if(from === 'Km' && To ==='ft')
+    {
+      console.log(`${distance}Km = ${distance*3281}ft`);
+    }
+
+  }
+</script>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+
+<body>
+  <script>
+    // const num = [-2, -1, 0, 99];
+    const num = [1,2,3];
+    increaseNumber(num, 3);
+
+    function increaseNumber(num = [], increaseBy) {
+      for (let i = 0; i <= num.length - 1; i++) {
+        num[i] += increaseBy;
+      }
+      console.log(`${num}`);
+    }
+    
+  </script>
+</body>
+
+</html>

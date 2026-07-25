@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <script>
+    // const nums = ['hi', 'hello' , 'good'];
+    const nums = [1,20,22,24,5];
+    console.log(`${nums}`);
+
+    swapArray();
+    console.log(`After Swap : ${nums}`);
+
+    function swapArray() 
+    {
+      let first = nums[0];
+      nums[0] = nums[nums.length - 1];
+      nums[nums.length - 1] = first;
+
+    }
+  </script>
+</body>
+</html>

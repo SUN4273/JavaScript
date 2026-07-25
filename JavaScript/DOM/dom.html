@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>DOM</title>
+</head>
+<body>
+  <button>hello</button>
+  <button class = "js-btn">Second button</button>
+
+  <script>
+    console.log(document.querySelector("button").innerHTML);
+    // document.querySelector("button").innerHTML = "Changed";
+
+    const buttonElement = (document.querySelector(".js-btn"));
+    console.log(buttonElement);
+
+
+    /*
+    console.log(document.title);
+    document.title = "changed";
+    
+    console.log(document.body); // html converted in javaScript code
+    console.log(typeof document.body); 
+
+    console.log(document.body.innerHTML);
+    document.body.innerHTML = "<button>Good Job!</button>";
+    */
+
+
+    /*
+    document.body.innerHTML = "hello";
+    document.title = "Good job!";
+    */
+  </script>
+</body>
+</html>

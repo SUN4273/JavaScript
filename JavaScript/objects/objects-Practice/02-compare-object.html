@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Methods</title>
+</head>
+
+<body>
+  <script>
+    const product1 = {
+      name: 'football',
+      price: 500
+    };
+    const product2 = {
+      name: 'Vivo v40 pro',
+      price: 50000
+    };
+
+    console.log(isSameProduct(product1, product2));
+
+
+    // comparePrice(product1, product2); // calling the function 
+
+
+
+    // function comparePrice(product1, product2) {
+    //   if (product1.price > product2.price) {
+    //     console.log(product1);
+    //   } else {
+    //     console.log(product2);
+    //   }
+    // }
+
+    function isSameProduct(product1, product2) {
+      if (product1.name === product2.name && product1.price === product2.price) {
+        return true;
+      } else {
+        return false;
+      }
+    }
+  </script>
+</body>
+
+</html>

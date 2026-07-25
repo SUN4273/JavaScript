@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <title>Objects</title>
+</head>
+
+<body>
+  <script>
+    const product = {
+      name: 'socks',
+      price: 100,
+      tag: 'normal'
+    };
+    /*
+        console.log(product); // object
+        console.log(product.name); // string
+        console.log(product.price); // number
+    
+        product.name = 'cotton socks'; //update
+        product.newProperty = true; // adding newProperties
+        console.log(product); // access or print in console
+        delete product.newProperty; // delete the property
+        console.log(product);
+        
+    */
+    const product2 = {
+      name: 'shirt',
+      'delivery-time': '1-day',
+      rating: {
+        name: 'object inside object',
+        stars: 3.4,
+        count: 86
+      },
+      fun: function fun1() {
+        console.log('using function inside objects.');
+      }
+
+    };
+    /*
+        console.log(product2.name);
+        console.log(product2['delivery-time']); // using braket notation to access these kind of variables.
+        // yaha pr agaar haam dot operator use krenge toh JS delivery or time or alag alag maan kr calculation krne ki kosish krega.
+    
+        console.log(product2['rating']);
+        product2.fun(); // callin function using fun property not fun1 .
+        console.log(typeof product2.fun); // type is function
+        console.log(typeof console); // console is object.
+        console.log(typeof console.log); // .log is function inside the object  
+        // function inside the object is called Method.
+    */
+
+
+
+    // Built-In Objects
+
+
+    // JSON and LocalStorage objects
+
+    // JSON is the file or strings stores in it. we use JSON.stringfy to convert the JavaScript code to JSON file , we use this JSON files on every computer. We also use the JSON.parse to convert back the JSON file to JavaScript code.
+    // JSON.stringfy ---> JS to Strings files.
+    // JSON.parse ---> Strings to JavaScript code.
+
+    /* console.log(JSON.stringify(product2));
+ 
+     let jsonFile = JSON.stringify(product2);
+ 
+     console.log(JSON.parse(jsonFile)); */
+
+
+
+    /* Local storage ka kaam data ko permanent store krwane k liye hota h jese ki agar haam page ko refresh krte h to data automatically zeroo ho jata h toh usko prevent krne k liye haam local stroage ko use krte h.
+    Local stroage yaha setItem ki help se haam data ko add krte h or include krte h or getItem ki help se haam data ko fetch krte h taaki wo display krwa sakee */
+    localStorage.setItem('name', 'sun'); // setItem yaha pr 2 arguments leta h or wo strings m hee hone chaiyee. local storage only support strings so we convert it using JSON.stringfy()
+    console.log(localStorage.getItem('name')); // or object kaa naam ya jo property ko set kra h usko get me de do output k liye to wo retrun kr degaa
+
+
+
+    // Auto-Boxing ---> It means it is the special box that helps to update or manipulate the Strings. It also used in float and boolean values but not used for null or undefined values.
+
+    /*  console.log('sunny'.length);
+      console.log('Kite'.toUpperCase());
+  
+      console.log(3.0.toString());
+      console.log(true.toString());
+  */
+
+
+    // Objects uses References
+
+    const object1 = {
+      message: 'hello'
+    };
+
+    const object2 = object1; // yaha pr object2 ne object1 ki reference address ko liya h na ki uske andar k message ko wo address se access kr rha h .
+
+    /*    object1.message = 'Konichiwa';
+        console.log(object1); 
+        console.log(object2);
+    
+        const object3 = {
+          message: 'Konichiwa'
+        };
+    
+        console.log(object3 === object1); // Yaha pr obj1 or obj3 dono k pass same message h but fir bhi false kyuki ye reference dependend h Scope alag alag h unke.
+    
+        console.log(object2 === object1); // True hoga.
+    
+      */
+
+
+    // Some shortcuts 
+
+    const object4 = {
+      message: 'first day',
+      price: 400
+    };
+
+    // const message = object4.message ; 
+    // Yaha pr agar hamare variable or object ka property naam same h toh. haam niche diye gye shortcut ko use kr sakte h. Esko destructing kehte h javaScript m
+
+    const { message, price } = object4; // shrotcut
+    console.log(message);
+    console.log(price);  // access obj's property.
+
+
+    const object5 = {
+      //message : message // yaha pr haamne obj4 k message ko access kra h jo ki first day h.
+      message // toh haam esko sirf only message naam se bhi access kr sakte h esko Shorthand Property kehte h.
+    };
+    // console.log(object5); 
+
+
+
+    // Shorthand Method --->
+
+    const object6 = {
+      // method: function fun1() {
+      //   console.log('METHOD')
+      // } // yaha pr haam esse function use krte thee objects k andar.
+
+      method() {
+        console.log('method');
+      } // but haam esse bhi fucntion ko use or likh sakte h shortcut tarike se.
+
+    };
+
+    object6.method();
+
+
+  </script>
+</body>
+
+</html>
