@@ -74,7 +74,7 @@
         // Only use eval() for learning purposes.
         calculation = eval(calculation);
         console.log(calculation);
-
+        localStorage.setItem('calculation', calculation);
 
       ">=</button>
 
@@ -87,19 +87,20 @@
     <button onclick="
         calculation = '';
         console.log(calculation);
-        localStorage.removeItem('calculation');
+
+        localStorage.setItem('calculation',calculation);
       ">Clear</button>
   </p>
 
 
   <script>
-    let calculation = JSON.parse(localStorage.getItem('calculation')) || '';
+    let calculation = localStorage.getItem('calculation') || '';
 
 
     function updateCalculation(value) {
       calculation += value;
       console.log(calculation);
-      localStorage.setItem('calculation', JSON.stringify(calculation));
+      localStorage.setItem('calculation', calculation);
     }
 
   </script>
