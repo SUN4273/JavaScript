@@ -1,0 +1,41 @@
+    body {
+      background-color: black;
+    }
+
+    .one-btn {
+      background-color: rgb(51, 51, 51);
+      color: white;
+      border: 1px solid transparent;
+      height: 60px;
+      width: 60px;
+      border-radius: 30px;
+      font-size: 25px;
+      margin-right: 5px;
+    }
+
+    .operator-btn {
+      background-color: rgb(254, 160, 10);
+      color: white;
+      border: 1px solid transparent;
+      height: 60px;
+      width: 60px;
+      border-radius: 30px;
+      font-size: 25px;
+    }
+
+    .clear-btn {
+      background-color: rgb(51, 51, 51);
+      color: white;
+      border: 1px solid transparent;
+      height: 60px;
+      width: 60px;
+      border-radius: 30px;
+      font-size: 15px;
+    }
+
+    .result {
+      margin: auto;
+      color: white;
+      font-size: 50px;
+      font-family: arial;
+    }
